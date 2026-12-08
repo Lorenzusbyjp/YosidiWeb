@@ -331,6 +331,7 @@ Cosas que se decidieron por una razón concreta y no conviene revertir sin conte
 - Web: https://www.yosidi.com
 - Email: support@yosidi.com
 - App Store: https://apps.apple.com/app/yosidi-cad/id6743679420
+- Enlace de campaña (botones de descarga y «App Store» del pie, en las plantillas): https://apps.apple.com/app/apple-store/id6743679420?pt=127718164&ct=yosidi-web&mt=8 — `ct=yosidi-web` hace que las descargas desde la web salgan como campaña en App Store Connect → Analytics. El JSON-LD, `llms.txt` y `ai-search-summary.html` mantienen la URL canónica sin parámetros.
 
 ---
 © YOSIDI CAD. Todos los derechos reservados.
