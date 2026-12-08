@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "Planimetrie CAD dal primo sopralluogo",
-    "subtitle": "Misura con il tuo laser Bluetooth. Disegna, quota ed esporta in DXF dal tuo iPad o iPhone.",
+    "subtitle": "Misura con il tuo laser Bluetooth, disegna e quota su iPad o iPhone. Apri il DXF che ti mandano e restituiscilo finito.",
     "countries_prefix": "Utilizzato in",
     "countries_suffix": "paesi",
     "download_btn": "Scarica dall'App Store",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Misura",
       "measure": "Laser Bluetooth",
-      "output_label": "Consegna",
       "internet_label": "Internet",
-      "internet": "Non serve"
+      "internet": "Non serve",
+      "dxf": "Importa ed esporta"
     },
-    "plan_caption": "Così YOSIDI disegna la planimetria di esempio inclusa nell'app.",
+    "plan_caption": "Con YOSIDI, la misura del laser va dritta nella planimetria. Disegno accelerato.",
     "plan_title": "Planimetria di un'abitazione disegnata in YOSIDI CAD, con superfici e quote"
   },
   "workflow": {

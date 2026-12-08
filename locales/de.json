@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "CAD-Pläne ab der ersten Begehung",
-    "subtitle": "Mit Bluetooth-Laser messen. Zeichnen, bemaßen und als DXF exportieren — auf iPad oder iPhone.",
+    "subtitle": "Mit dem Bluetooth-Laser messen, zeichnen und bemaßen auf iPad oder iPhone. Öffnen Sie die DXF, die Sie bekommen, und geben Sie sie fertig zurück.",
     "countries_prefix": "Genutzt in",
     "countries_suffix": "Ländern",
     "download_btn": "Im App Store laden",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Messung",
       "measure": "Bluetooth-Laser",
-      "output_label": "Ausgabe",
       "internet_label": "Internet",
-      "internet": "Nicht nötig"
+      "internet": "Nicht nötig",
+      "dxf": "Import und Export"
     },
-    "plan_caption": "So zeichnet YOSIDI den Beispielplan, der in der App enthalten ist.",
+    "plan_caption": "Mit YOSIDI landet das Lasermaß direkt im Plan. Zeichnung beschleunigt.",
     "plan_title": "Grundriss einer Wohnung, gezeichnet in YOSIDI CAD, mit Flächen und Bemaßung"
   },
   "workflow": {

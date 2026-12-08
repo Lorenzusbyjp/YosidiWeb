@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "CAD plans from your first site visit",
-    "subtitle": "Measure with your Bluetooth laser. Draw, dimension, and export to DXF on your iPad or iPhone.",
+    "subtitle": "Measure with your Bluetooth laser, draw and dimension on your iPad or iPhone. Open the DXF you were sent and hand it back finished.",
     "countries_prefix": "Used in",
     "countries_suffix": "countries",
     "download_btn": "Download on App Store",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Measuring",
       "measure": "Bluetooth laser",
-      "output_label": "Output",
       "internet_label": "Internet",
-      "internet": "Not needed"
+      "internet": "Not needed",
+      "dxf": "Import and export"
     },
-    "plan_caption": "How YOSIDI draws the sample plan that comes with the app.",
+    "plan_caption": "With YOSIDI, the laser measurement goes straight into the plan. Drawing sped up.",
     "plan_title": "Floor plan of a home drawn in YOSIDI CAD, with room areas and dimensions"
   },
   "workflow": {

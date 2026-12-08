@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "Plans CAO dès la première visite",
-    "subtitle": "Mesurez avec votre télémètre laser Bluetooth. Dessinez, cotez et exportez en DXF depuis votre iPad ou iPhone.",
+    "subtitle": "Mesurez avec votre laser Bluetooth, dessinez et cotez sur iPad ou iPhone. Ouvrez le DXF que l'on vous envoie et rendez-le terminé.",
     "countries_prefix": "Utilisé dans",
     "countries_suffix": "pays",
     "download_btn": "Télécharger sur l'App Store",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Mesure",
       "measure": "Laser Bluetooth",
-      "output_label": "Livrables",
       "internet_label": "Internet",
-      "internet": "Pas nécessaire"
+      "internet": "Pas nécessaire",
+      "dxf": "Import et export"
     },
-    "plan_caption": "Le plan d'exemple fourni avec l'app, tel que le dessine YOSIDI.",
+    "plan_caption": "Avec YOSIDI, la mesure du laser va directement dans le plan. Dessin accéléré.",
     "plan_title": "Plan d'un logement dessiné dans YOSIDI CAD, avec surfaces et cotes"
   },
   "workflow": {

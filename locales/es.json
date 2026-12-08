@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "Planos CAD desde la primera visita",
-    "subtitle": "Mide con tu láser Bluetooth. Dibuja, acota y exporta a DXF desde tu iPad o iPhone.",
+    "subtitle": "Mide con tu láser Bluetooth, dibuja y acota en tu iPad o iPhone. Abre el DXF que te pasan y entrégalo terminado.",
     "countries_prefix": "Usado en",
     "countries_suffix": "países",
     "download_btn": "Descargar en App Store",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Medición",
       "measure": "Láser Bluetooth",
-      "output_label": "Entrega",
       "internet_label": "Internet",
-      "internet": "No hace falta"
+      "internet": "No hace falta",
+      "dxf": "Importa y exporta"
     },
-    "plan_caption": "Así dibuja YOSIDI el plano de ejemplo que trae la app.",
+    "plan_caption": "Con YOSIDI, la medida del láser va directa al plano. Dibujo acelerado.",
     "plan_title": "Plano de una vivienda dibujado en YOSIDI CAD, con superficies y cotas"
   },
   "workflow": {

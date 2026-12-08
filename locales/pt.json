@@ -24,7 +24,7 @@
   },
   "hero": {
     "title": "Plantas CAD desde a primeira visita",
-    "subtitle": "Mede com o teu laser Bluetooth. Desenha, cota e exporta para DXF a partir do iPad ou iPhone.",
+    "subtitle": "Mede com o teu laser Bluetooth, desenha e cota no iPad ou iPhone. Abre o DXF que te enviam e entrega-o terminado.",
     "countries_prefix": "Utilizado em",
     "countries_suffix": "países",
     "download_btn": "Descarregar na App Store",
@@ -38,11 +38,11 @@
     "sheet": {
       "measure_label": "Medição",
       "measure": "Laser Bluetooth",
-      "output_label": "Entrega",
       "internet_label": "Internet",
-      "internet": "Não é preciso"
+      "internet": "Não é preciso",
+      "dxf": "Importa e exporta"
     },
-    "plan_caption": "Assim o YOSIDI desenha a planta de exemplo que vem com a app.",
+    "plan_caption": "Com o YOSIDI, a medida do laser vai direta para a planta. Desenho acelerado.",
     "plan_title": "Planta de uma habitação desenhada no YOSIDI CAD, com áreas e cotas"
   },
   "workflow": {
