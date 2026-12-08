@@ -19,12 +19,14 @@ YosidiWeb/
 ├── build.py                     ← Build script (genera todas las páginas)
 │
 ├── _src/                        ← Source files (no se sirven en producción)
+│   ├── data/                    ← Planta del ejemplo 2 de la app (hero), ver «Hero»
 │   ├── templates/               ← Plantillas HTML con [data-i18n] hooks
 │   │   ├── index.html
 │   │   ├── privacy.html
 │   │   ├── terms.html
 │   │   └── 404.html
 │   └── scripts/                 ← Herramientas de desarrollo
+│       ├── plan_svg.py          ← Dibuja el plano del hero en SVG (lo llama build.py)
 │       ├── optimize-images.sh
 │       └── update-image-dimensions.sh
 │
@@ -34,6 +36,7 @@ YosidiWeb/
 │   ├── fr.json, de.json, it.json, pt.json
 │
 ├── css/styles.css               ← Estilos compartidos (todos los idiomas)
+├── fonts/                       ← Montserrat de la marca, en woff2 recortado (licencia OFL)
 ├── js/
 │   ├── i18n.js                  ← Toggle del switcher + persiste idioma elegido
 │   └── main.js                  ← Animaciones, carrusel, hamburguesa, etc.
@@ -250,6 +253,31 @@ Cosas que se decidieron por una razón concreta y no conviene revertir sin conte
 - **`locales/` vive en root, no en `_src/`.** Es source pero se edita con frecuencia (cambiar copy). Se prioriza accesibilidad sobre consistencia estricta.
 - **No editar a mano los HTMLs del root ni de `/<lang>/`.** Son output de `build.py`. Tu cambio se perderá la próxima vez que se regenere.
 - **`/laser-check/` es una herramienta de soporte oculta: no enlazarla ni meterla en el build.** Se comparte solo por correo con quien prueba un medidor láser: lee por Bluetooth lo que manda el medidor y genera un informe de texto que el usuario nos envía. Es la excepción a la regla anterior: un único HTML escrito a mano, con su CSS y su JS dentro, solo en inglés, que `build.py` no genera ni toca. Lleva `noindex,nofollow`. No añadirla a `sitemap.xml`, a `llms.txt`, a `ai-search-summary.html` ni a `robots.txt` (un `Disallow` anunciaría la ruta e impediría leer el `noindex`). El enlace que se manda lleva codificado (`?m=…`, en base64url; varios separados por comas) cómo empieza el nombre Bluetooth del medidor, para que la ventana de dispositivos del navegador enseñe ese medidor y nada más; sin él, lista todos los aparatos Bluetooth cercanos. **La página no nombra ninguna marca ni modelo de medidor, ni en el texto ni en el código ni en el enlace, y así debe seguir**: los servicios Bluetooth van solo por su identificador. Solo funciona en Chrome o Edge de ordenador (Web Bluetooth); en Safari y en iPad/iPhone muestra un aviso. Nunca escribe en el medidor ni sube nada a un servidor. Los informes recibidos **no se guardan en este repo**: llevan el número de serie del medidor del usuario.
+
+## Hero: «YOSIDI, CAD in situ»
+
+- **El lema no se traduce.** «CAD *in situ*» es latín y va igual en los 6 idiomas, como en el
+  logo y en los vídeos. Está en la plantilla con `translate="no"`, no en `locales/`.
+- **El H1 lleva el lema y la frase de siempre** (`hero.title`, «Planos CAD desde la primera
+  visita»): el lema es la marca y la frase lleva las palabras que se buscan. No quitar la frase.
+- **El plano es el ejemplo 2 de la app, en SVG en línea**, no una captura. Lo genera
+  `_src/scripts/plan_svg.py` en cada build (marcador `<!--PLAN_SVG-->` de la plantilla) a partir de
+  `_src/data/planta-ejemplo2.json` (copia de `media/herramientas/encabezado/planta.json` del repo
+  de la app) y de `_src/data/planta-ejemplo2-anotaciones.json` (dónde pone rótulos y cotas el
+  encabezado de la App Store: se volcó de `encabezado.swift`). Colores, tipos de línea y cotas son
+  los de la app, como en el encabezado. Las superficies llevan el separador decimal del idioma;
+  las cotas, punto en todos, como la app. Los nombres de las estancias van en inglés en todos los
+  idiomas (decisión del encabezado de la ficha).
+- **La animación es CSS** (dentro del propio SVG): primer trazo a ojo, llega la medida del láser
+  y el resto de la vivienda aparece desde esa estancia. `js/main.js` (`initPlanBanner`) solo hace
+  correr la cifra del banner de Línea, sincronizada con la animación del trazo. Sin JS el banner
+  enseña la medida final; con «reducir movimiento» el plano sale terminado y sin banner.
+- **Fuentes propias, sin Google Fonts**: `fonts/` lleva Montserrat ExtraBold, SemiBold y Medium
+  Italic recortadas a latín (sale de `media/herramientas/fuentes/` del repo de la app). Rehacerlas:
+  `pyftsubset <ttf> --unicodes="U+0020-007E,U+00A0-00FF,U+0131,U+0152-0153,U+2013-2014,U+2018-201E,U+2022,U+2026,U+20AC,U+00B2,U+00B7" --layout-features='kern,liga,tnum,lnum' --flavor=woff2`
+  (`pip install fonttools brotli`).
+- **El selector de idioma es `position: fixed`**: en móvil va a la izquierda de la hamburguesa y
+  entre 769 y 1360 px el menú le deja sitio. Antes la tapaba y pisaba el último enlace.
 
 ## Pendientes / mejoras futuras opcionales
 

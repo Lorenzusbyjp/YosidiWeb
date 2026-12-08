@@ -34,7 +34,16 @@
       "offline": "Works offline",
       "local_data": "Plans stay on device",
       "no_account": "No account needed"
-    }
+    },
+    "sheet": {
+      "measure_label": "Measuring",
+      "measure": "Bluetooth laser",
+      "output_label": "Output",
+      "internet_label": "Internet",
+      "internet": "Not needed"
+    },
+    "plan_caption": "How YOSIDI draws the sample plan that comes with the app.",
+    "plan_title": "Floor plan of a home drawn in YOSIDI CAD, with room areas and dimensions"
   },
   "workflow": {
     "title": "From visit to plan in 3 steps",

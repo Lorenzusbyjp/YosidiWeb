@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initCarousel();
     initSmoothScroll();
     initCountriesCounter();
+    initPlanBanner();
     initHamburgerMenu();
     setCurrentYear();
 });
@@ -87,6 +88,10 @@ function initCountriesCounter() {
     if (!counterElement) return;
 
     const target = parseInt(counterElement.getAttribute('data-target'), 10);
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        counterElement.textContent = target;
+        return;
+    }
     // Always count up from zero. The real number stays in the HTML (so crawlers
     // and no-JS visitors read it); JS only animates on top of it — SEO-safe.
     const startValue = 0;
@@ -123,6 +128,53 @@ function initCountriesCounter() {
         };
         requestAnimationFrame(animate);
     }
+}
+
+// ========================================
+// Hero plan: the measure in the Line banner
+// The SVG animates itself with CSS (_src/scripts/plan_svg.py). This only runs the
+// number in the banner along with the first stroke: it grows while the line is
+// drawn by eye and jumps to the real measure when the laser reading arrives.
+// Without JS the banner shows the final measure.
+// ========================================
+function initPlanBanner() {
+    const value = document.querySelector('.plan .banner-value');
+    const trace = document.querySelector('.plan .trace');
+    if (!value || !trace || !trace.getAnimations) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const plan = value.closest('svg');
+    const tTrace = parseFloat(plan.dataset.tTrace);
+    const tRough = parseFloat(plan.dataset.tRough);
+    const tLaser = parseFloat(plan.dataset.tLaser);
+    const rough = parseFloat(plan.dataset.rough);
+    const full = parseFloat(plan.dataset.full);
+    const comma = value.textContent.indexOf(',') !== -1;
+    const format = (n) => {
+        const s = n.toFixed(2);
+        return comma ? s.replace('.', ',') : s;
+    };
+    const easeInOut = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+
+    // The CSS animation of the stroke is the clock: its delays count from the same start
+    const clock = trace.getAnimations()[0];
+    if (!clock) return;
+
+    const tick = () => {
+        if (clock.playState === 'finished' || clock.playState === 'idle') {
+            value.textContent = format(full);
+            return;
+        }
+        const t = (clock.currentTime || 0) / 1000;
+        let n;
+        if (t < tTrace) n = 0;
+        else if (t < tRough) n = rough * easeInOut((t - tTrace) / (tRough - tTrace));
+        else if (t < tLaser) n = rough;
+        else n = rough + (full - rough) * Math.min(1, (t - tLaser) / 0.08);
+        value.textContent = format(n);
+        requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
 }
 
 // ========================================

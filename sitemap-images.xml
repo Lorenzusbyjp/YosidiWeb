@@ -4,10 +4,6 @@
   <url>
     <loc>https://www.yosidi.com/</loc>
     <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad showing YOSIDI CAD with a professional as-built plan surveyed on-site</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Professional on-site survey: from real space to CAD floor plan</image:caption>
     </image:image>
@@ -50,10 +46,6 @@
   </url>
   <url>
     <loc>https://www.yosidi.com/es/</loc>
-    <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad con YOSIDI CAD mostrando un plano profesional levantado in situ</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Levantamiento profesional in situ: del espacio real al plano CAD</image:caption>
@@ -98,10 +90,6 @@
   <url>
     <loc>https://www.yosidi.com/fr/</loc>
     <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad affichant YOSIDI CAD avec un plan professionnel relevé sur site</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Relevé professionnel sur site : de l'espace réel au plan CAO</image:caption>
     </image:image>
@@ -144,10 +132,6 @@
   </url>
   <url>
     <loc>https://www.yosidi.com/de/</loc>
-    <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad mit YOSIDI CAD und einem professionellen Aufmaß-Plan vor Ort</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Professionelles Aufmaß vor Ort: vom realen Raum zum CAD-Plan</image:caption>
@@ -192,10 +176,6 @@
   <url>
     <loc>https://www.yosidi.com/it/</loc>
     <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad con YOSIDI CAD che mostra una planimetria professionale rilevata in loco</image:caption>
-    </image:image>
-    <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Rilievo professionale in loco: dallo spazio reale alla planimetria CAD</image:caption>
     </image:image>
@@ -238,10 +218,6 @@
   </url>
   <url>
     <loc>https://www.yosidi.com/pt/</loc>
-    <image:image>
-      <image:loc>https://www.yosidi.com/images/optimized/IPAD%20SCREENSHOT.png</image:loc>
-      <image:caption>iPad com YOSIDI CAD a mostrar uma planta profissional levantada no local</image:caption>
-    </image:image>
     <image:image>
       <image:loc>https://www.yosidi.com/images/optimized/screenshot1.png</image:loc>
       <image:caption>Levantamento profissional no local: do espaço real à planta CAD</image:caption>

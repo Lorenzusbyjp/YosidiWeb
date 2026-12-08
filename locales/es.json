@@ -34,7 +34,16 @@
       "offline": "Funciona sin conexión",
       "local_data": "Planos en tu dispositivo",
       "no_account": "Sin cuenta"
-    }
+    },
+    "sheet": {
+      "measure_label": "Medición",
+      "measure": "Láser Bluetooth",
+      "output_label": "Entrega",
+      "internet_label": "Internet",
+      "internet": "No hace falta"
+    },
+    "plan_caption": "Así dibuja YOSIDI el plano de ejemplo que trae la app.",
+    "plan_title": "Plano de una vivienda dibujado en YOSIDI CAD, con superficies y cotas"
   },
   "workflow": {
     "title": "De la visita al plano en 3 pasos",

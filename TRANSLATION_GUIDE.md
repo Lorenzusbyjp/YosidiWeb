@@ -16,6 +16,10 @@ _src/templates/*.html  +  locales/{lang}.json  →  python3 build.py  →  HTML 
 
 ## Tagline / brand voice
 
+The brand lema is **"YOSIDI, CAD *in situ*"**. It is Latin and stays **identical in every
+language** (never «CAD in loco», «CAD vor Ort»…). It lives in the template with `translate="no"`,
+not in the locales. The phrase below is the descriptive line that goes with it in the hero H1.
+
 The product lema is **"[Plans] CAD from the first site visit"**, expressed naturally in each language:
 
 | Lang | Hero title (lema) | Verb form (used in meta description) |

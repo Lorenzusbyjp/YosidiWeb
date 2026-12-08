@@ -27,6 +27,9 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent
 TEMPLATES_DIR = ROOT / "_src" / "templates"
+
+sys.path.insert(0, str(ROOT / "_src" / "scripts"))
+import plan_svg  # noqa: E402  (plano del hero, ver _src/scripts/plan_svg.py)
 LOCALES_DIR = ROOT / "locales"
 SITE_URL = "https://www.yosidi.com"
 
@@ -345,6 +348,9 @@ def render(template_html: str, translations: dict, lang: str, page: str) -> str:
     # Pretty output (str() preserves original formatting reasonably).
     rendered = str(soup)
     rendered = rewrite_resource_paths(rendered)
+    if "<!--PLAN_SVG-->" in rendered:
+        title = t(translations, "hero.plan_title") or "Floor plan drawn in YOSIDI CAD"
+        rendered = rendered.replace("<!--PLAN_SVG-->", plan_svg.render(lang, title))
     return rendered
 
 
@@ -445,10 +451,11 @@ def build_sitemap() -> str:
 
 
 def build_image_sitemap(translations_by_lang: dict) -> str:
-    """Generate sitemap-images.xml: each language home page with its 11 images
-    (hero + 10 gallery shots), each with the localized caption from the locale."""
-    image_files = ["IPAD%20SCREENSHOT.png"] + [f"screenshot{i}.png" for i in range(1, 11)]
-    keys = ["images.hero_alt"] + [f"images.gallery.shot{i}" for i in range(1, 11)]
+    """Generate sitemap-images.xml: each language home page with its 10 gallery
+    shots, each with the localized caption from the locale. (The hero is now an
+    inline SVG plan, not an image file, so it has no entry here.)"""
+    image_files = [f"screenshot{i}.png" for i in range(1, 11)]
+    keys = [f"images.gallery.shot{i}" for i in range(1, 11)]
 
     def xml_escape(s: str) -> str:
         return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")

@@ -34,7 +34,16 @@
       "offline": "Funziona offline",
       "local_data": "Planimetrie sul dispositivo",
       "no_account": "Senza account"
-    }
+    },
+    "sheet": {
+      "measure_label": "Misura",
+      "measure": "Laser Bluetooth",
+      "output_label": "Consegna",
+      "internet_label": "Internet",
+      "internet": "Non serve"
+    },
+    "plan_caption": "Così YOSIDI disegna la planimetria di esempio inclusa nell'app.",
+    "plan_title": "Planimetria di un'abitazione disegnata in YOSIDI CAD, con superfici e quote"
   },
   "workflow": {
     "title": "Dal sopralluogo alla planimetria in 3 passi",

@@ -34,7 +34,16 @@
       "offline": "Funktioniert offline",
       "local_data": "Pläne auf Ihrem Gerät",
       "no_account": "Kein Konto nötig"
-    }
+    },
+    "sheet": {
+      "measure_label": "Messung",
+      "measure": "Bluetooth-Laser",
+      "output_label": "Ausgabe",
+      "internet_label": "Internet",
+      "internet": "Nicht nötig"
+    },
+    "plan_caption": "So zeichnet YOSIDI den Beispielplan, der in der App enthalten ist.",
+    "plan_title": "Grundriss einer Wohnung, gezeichnet in YOSIDI CAD, mit Flächen und Bemaßung"
   },
   "workflow": {
     "title": "Vom Ortstermin zum Plan in 3 Schritten",

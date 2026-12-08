@@ -34,7 +34,16 @@
       "offline": "Funciona offline",
       "local_data": "Plantas no teu dispositivo",
       "no_account": "Sem conta"
-    }
+    },
+    "sheet": {
+      "measure_label": "Medição",
+      "measure": "Laser Bluetooth",
+      "output_label": "Entrega",
+      "internet_label": "Internet",
+      "internet": "Não é preciso"
+    },
+    "plan_caption": "Assim o YOSIDI desenha a planta de exemplo que vem com a app.",
+    "plan_title": "Planta de uma habitação desenhada no YOSIDI CAD, com áreas e cotas"
   },
   "workflow": {
     "title": "Da visita à planta em 3 passos",

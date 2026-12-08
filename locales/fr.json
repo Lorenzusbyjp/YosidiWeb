@@ -34,7 +34,16 @@
       "offline": "Fonctionne hors ligne",
       "local_data": "Plans sur votre appareil",
       "no_account": "Sans compte"
-    }
+    },
+    "sheet": {
+      "measure_label": "Mesure",
+      "measure": "Laser Bluetooth",
+      "output_label": "Livrables",
+      "internet_label": "Internet",
+      "internet": "Pas nécessaire"
+    },
+    "plan_caption": "Le plan d'exemple fourni avec l'app, tel que le dessine YOSIDI.",
+    "plan_title": "Plan d'un logement dessiné dans YOSIDI CAD, avec surfaces et cotes"
   },
   "workflow": {
     "title": "Du relevé au plan en 3 étapes",
