@@ -188,6 +188,26 @@ def add_breadcrumb_jsonld(soup: BeautifulSoup, lang: str, page: str, translation
     soup.head.append(script)
 
 
+# Files linked from every page that change with the design. GitHub Pages lets browsers keep
+# them 10 minutes (max-age=600) under the same URL: a new page with an old stylesheet showed
+# the new hero unstyled in Chrome. Each link carries a fingerprint of the file's content, so a
+# changed file is a new URL and an unchanged one stays cached.
+VERSIONED_ASSETS = ["css/styles.css", "js/main.js", "js/i18n.js"]
+
+
+def asset_fingerprint(rel: str) -> str:
+    import hashlib
+    return hashlib.sha256((ROOT / rel).read_bytes()).hexdigest()[:10]
+
+
+def version_assets(html: str) -> str:
+    for rel in VERSIONED_ASSETS:
+        v = asset_fingerprint(rel)
+        for q in ('"', "'"):
+            html = html.replace(f"{q}/{rel}{q}", f"{q}/{rel}?v={v}{q}")
+    return html
+
+
 def rewrite_resource_paths(html: str) -> str:
     """Rewrite ./css/, ./images/, ./js/, ./fonts/, ./media/ to absolute paths."""
     # Limit to known resource folders to avoid breaking inter-page links.
@@ -354,6 +374,7 @@ def render(template_html: str, translations: dict, lang: str, page: str) -> str:
     # Pretty output (str() preserves original formatting reasonably).
     rendered = str(soup)
     rendered = rewrite_resource_paths(rendered)
+    rendered = version_assets(rendered)
     if "<!--PLAN_SVG-->" in rendered:
         title = t(translations, "hero.plan_title") or "Floor plan drawn in YOSIDI CAD"
         rendered = rendered.replace("<!--PLAN_SVG-->", plan_svg.render(lang, title))
