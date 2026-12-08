@@ -28,7 +28,7 @@
     "countries_prefix": "Genutzt in",
     "countries_suffix": "Ländern",
     "download_btn": "Im App Store laden",
-    "learn_more": "Mehr erfahren",
+    "learn_more": "Ein echtes Aufmaß ansehen",
     "trust": {
       "bluetooth": "Laser-Distanzmesser koppeln",
       "offline": "Funktioniert offline",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Beginnen Sie mit dem Aufmaß ab der ersten Begehung",
-      "subtitle": "Kostenloser Download, kein Konto. Die ersten 3 Exporte sind inklusive.",
+      "subtitle": "Kostenloser Download, kein Konto. Die ersten 3 Exporte und der erste Abo-Monat sind kostenlos.",
       "button": "Im App Store laden",
-      "note": "Danach exportieren Sie DXF und PDF mit dem Monatsabo oder mit Export-Paketen."
+      "note": "Danach exportieren Sie DXF, PDF oder PNG mit dem Monatsabo oder mit Export-Paketen."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-en.mp4",
     "poster": "./media/sorda/casa-sorda-en.webp",
     "film_credit": " von Eva Libertad (2025)",
-    "film_link": "IMDb-Eintrag"
+    "film_link": "IMDb-Eintrag",
+    "summary": {
+      "title": "Was das Video zeigt",
+      "s1": "Die erste Linie der Küche beginnt, neben dem Hinweis auf den Film.",
+      "s2": "Das echte Maß, 3,18 m, passt die Linie an, und die Küche schließt sich mit ihren Wänden.",
+      "s3": "Türen und Fenster der Küche; ein Tippen berechnet ihre Fläche.",
+      "s4": "Der Rest des Hauses entsteht: der Garagenflügel, Treppen, Grundstücksmauern und Veranden.",
+      "s5": "Namen und Flächen der 20 Bereiche erscheinen.",
+      "s6": "Kettenbemaßung für Haus und Grundstück.",
+      "s7": "Exportieren: Der Plan geht als DXF hinaus, bereit zum Teilen.",
+      "s8": "Abschluss mit der Marke: YOSIDI, CAD in situ."
+    }
   }
 }

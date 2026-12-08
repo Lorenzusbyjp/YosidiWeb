@@ -46,8 +46,22 @@ function initHamburgerMenu() {
         document.body.style.overflow = '';
     }
 
-    hamburger.addEventListener('click', toggleMenu);
+    hamburger.addEventListener('click', () => {
+        toggleMenu();
+        if (navMenu.classList.contains('open')) {
+            const first = navMenu.querySelector('.nav-link');
+            if (first) first.focus();
+        }
+    });
     overlay.addEventListener('click', closeMenu);
+
+    // Escape closes the menu and gives the focus back to the button that opened it
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navMenu.classList.contains('open')) {
+            closeMenu();
+            hamburger.focus();
+        }
+    });
 
     // Close menu when clicking a nav link
     navMenu.querySelectorAll('.nav-link').forEach(link => {
@@ -243,11 +257,34 @@ function initCarousel() {
         });
     });
 
-    // Keyboard navigation
+    // Keyboard navigation: only while the focus or the pointer is on the gallery
+    // (the arrows used to change the screenshot from anywhere in the page)
+    const carousel = track.closest('.gallery-carousel') || track;
     document.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+        if (!carousel.contains(document.activeElement) && !carousel.matches(':hover')) return;
         if (e.key === 'ArrowLeft') prevSlide();
-        else if (e.key === 'ArrowRight') nextSlide();
+        else nextSlide();
     });
+
+    // The ten screenshots are loading="lazy" so the first visit doesn't download them.
+    // Slides other than the active one are display:none, and the browser would only fetch
+    // them when shown (a blank flash on the first swipe). So when the gallery gets close,
+    // all ten switch to eager and download together.
+    const lazyImages = track.querySelectorAll('img[loading="lazy"]');
+    const loadAll = () => lazyImages.forEach(img => { img.loading = 'eager'; });
+    if ('IntersectionObserver' in window) {
+        const near = new IntersectionObserver((entries) => {
+            if (entries.some(entry => entry.isIntersecting)) {
+                loadAll();
+                near.disconnect();
+            }
+        }, { rootMargin: '800px 0px' });
+        near.observe(track);
+    } else {
+        loadAll();
+    }
+    [prevBtn, nextBtn, ...dots].forEach(el => el && el.addEventListener('click', loadAll, { once: true }));
 
     // Touch/swipe support
     let touchStartX = 0;
@@ -286,6 +323,12 @@ function initSmoothScroll() {
                     top: offsetPosition,
                     behavior: 'smooth'
                 });
+
+                // Keyboard and screen reader users continue from the target, not from the link
+                if (!targetElement.matches('a, button, input, select, textarea, [tabindex]')) {
+                    targetElement.setAttribute('tabindex', '-1');
+                }
+                targetElement.focus({ preventScroll: true });
             }
         });
     });

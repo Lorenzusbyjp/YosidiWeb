@@ -28,7 +28,7 @@
     "countries_prefix": "Usado en",
     "countries_suffix": "países",
     "download_btn": "Descargar en App Store",
-    "learn_more": "Conoce más",
+    "learn_more": "Ver un levantamiento real",
     "trust": {
       "bluetooth": "Conecta tu medidor láser",
       "offline": "Funciona sin conexión",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Empieza a levantar planos desde la primera visita",
-      "subtitle": "Descarga gratuita y sin cuenta. Tus 3 primeras exportaciones, gratis.",
+      "subtitle": "Descarga gratuita y sin cuenta. Tus 3 primeras exportaciones y el primer mes de suscripción, gratis.",
       "button": "Descargar en App Store",
-      "note": "Después, exporta a DXF y PDF con la suscripción mensual o con paquetes de exportaciones."
+      "note": "Después, exporta a DXF, PDF o PNG con la suscripción mensual o con paquetes de exportaciones."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-es.mp4",
     "poster": "./media/sorda/casa-sorda-es.webp",
     "film_credit": ", de Eva Libertad (2025)",
-    "film_link": "Ficha en IMDb"
+    "film_link": "Ficha en IMDb",
+    "summary": {
+      "title": "Qué se ve en el vídeo",
+      "s1": "Empieza la primera línea de la cocina, junto al rótulo con la película.",
+      "s2": "La medida real, 3,18 m, ajusta la línea y la cocina se cierra con sus muros.",
+      "s3": "Puertas y ventana de la cocina; un toque calcula su superficie.",
+      "s4": "Se dibuja el resto de la casa: el ala de la cochera, las escaleras, las tapias y los porches.",
+      "s5": "Aparecen los nombres y las superficies de los 20 recintos.",
+      "s6": "Las cotas en cadena, de la vivienda y de la parcela.",
+      "s7": "Exportar: el plano sale en DXF, listo para compartir.",
+      "s8": "Cierre con la marca: YOSIDI, CAD in situ."
+    }
   }
 }

@@ -28,7 +28,7 @@
     "countries_prefix": "Utilisé dans",
     "countries_suffix": "pays",
     "download_btn": "Télécharger sur l'App Store",
-    "learn_more": "En savoir plus",
+    "learn_more": "Voir un vrai relevé",
     "trust": {
       "bluetooth": "Connectez votre télémètre laser",
       "offline": "Fonctionne hors ligne",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Commencez à relever des plans dès la première visite",
-      "subtitle": "Téléchargement gratuit, sans compte. Vos 3 premiers exports sont offerts.",
+      "subtitle": "Téléchargement gratuit, sans compte. Vos 3 premiers exports et votre premier mois d'abonnement sont offerts.",
       "button": "Télécharger sur l'App Store",
-      "note": "Ensuite, exportez en DXF et PDF avec l'abonnement mensuel ou des packs d'exports."
+      "note": "Ensuite, exportez en DXF, PDF ou PNG avec l'abonnement mensuel ou des packs d'exports."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-en.mp4",
     "poster": "./media/sorda/casa-sorda-en.webp",
     "film_credit": ", d'Eva Libertad (2025)",
-    "film_link": "Fiche IMDb"
+    "film_link": "Fiche IMDb",
+    "summary": {
+      "title": "Ce que montre la vidéo",
+      "s1": "La première ligne de la cuisine commence, à côté de la mention du film.",
+      "s2": "La mesure réelle, 3,18 m, ajuste la ligne et la cuisine se ferme avec ses murs.",
+      "s3": "Portes et fenêtre de la cuisine ; un toucher calcule sa surface.",
+      "s4": "Le reste de la maison se dessine : l'aile du garage, les escaliers, les murs de clôture et les porches.",
+      "s5": "Les noms et les surfaces des 20 espaces apparaissent.",
+      "s6": "Les cotes en chaîne, de la maison et de la parcelle.",
+      "s7": "Exporter : le plan part en DXF, prêt à partager.",
+      "s8": "Fin avec la marque : YOSIDI, CAD in situ."
+    }
   }
 }

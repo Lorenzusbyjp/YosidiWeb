@@ -256,6 +256,17 @@ Cosas que se decidieron por una razón concreta y no conviene revertir sin conte
   `build.py`, `VERSIONED_ASSETS`). GitHub Pages deja que el navegador guarde cada fichero 10 minutos
   con la misma URL; al publicar el hero nuevo, Chrome mezcló la página nueva con la hoja de estilos
   vieja y los recuadros salían como texto. No quitar la huella ni enlazar esos ficheros a mano.
+- **Galería: `loading="lazy"` y el script la pasa a `eager` al acercarse** (`initCarousel`). Las
+  diapositivas inactivas son `display:none` y con lazy a secas no se bajaban hasta enseñarse (salía
+  un parpadeo azul: por eso se quitó lazy en su día). Así la primera visita no baja las 10 capturas
+  (~260 KB) y la galería tampoco parpadea. No quitar ninguna de las dos partes.
+- **Menú móvil cerrado: `visibility: hidden`**, no solo fuera de pantalla: si no, el tabulador entraba
+  en sus enlaces y desplazaba la página 280 px. Sus enlaces solo animan el color (la regla global
+  `a { transition: all }` animaba también la visibilidad y el foco no entraba al abrir). Escape lo
+  cierra y devuelve el foco a la hamburguesa. «Saltar al contenido» lleva a `<main id="main">`.
+- **Las flechas del teclado solo mueven la galería con el foco o el puntero encima.**
+- **`robots.txt` sin la línea `LLMs:`**: no es una directiva estándar y Lighthouse la daba por
+  error. `llms.txt` se descubre sin ella; queda como comentario.
 - **`update-image-dimensions.sh` usa `grep`, no `rg`.** Antes requería `ripgrep` instalado. Cambiado para no tener dependencia extra. No re-introducir `rg`.
 - **`locales/` vive en root, no en `_src/`.** Es source pero se edita con frecuencia (cambiar copy). Se prioriza accesibilidad sobre consistencia estricta.
 - **No editar a mano los HTMLs del root ni de `/<lang>/`.** Son output de `build.py`. Tu cambio se perderá la próxima vez que se regenere.

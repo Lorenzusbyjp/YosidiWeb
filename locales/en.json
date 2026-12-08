@@ -28,7 +28,7 @@
     "countries_prefix": "Used in",
     "countries_suffix": "countries",
     "download_btn": "Download on App Store",
-    "learn_more": "Learn more",
+    "learn_more": "See a real survey",
     "trust": {
       "bluetooth": "Connect your laser meter",
       "offline": "Works offline",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Start delivering plans from your first site visit",
-      "subtitle": "Free download, no account. Your first 3 exports are free.",
+      "subtitle": "Free download, no account. Your first 3 exports and your first month of subscription are free.",
       "button": "Download on App Store",
-      "note": "After that, export DXF and PDF with the monthly subscription or with export packs."
+      "note": "After that, export to DXF, PDF, or PNG with the monthly subscription or with export packs."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-en.mp4",
     "poster": "./media/sorda/casa-sorda-en.webp",
     "film_credit": " (Deaf), directed by Eva Libertad, 2025",
-    "film_link": "IMDb page"
+    "film_link": "IMDb page",
+    "summary": {
+      "title": "What the video shows",
+      "s1": "The first line of the kitchen starts, next to the caption about the film.",
+      "s2": "The real measurement, 3.18 m, fits the line, and the kitchen closes with its walls.",
+      "s3": "Kitchen doors and window; one tap calculates its area.",
+      "s4": "The rest of the house is drawn: the garage wing, stairs, boundary walls, and porches.",
+      "s5": "The names and areas of the 20 spaces appear.",
+      "s6": "Chained dimensions for the house and the plot.",
+      "s7": "Export: the plan goes out as a DXF, ready to share.",
+      "s8": "Closing with the brand: YOSIDI, CAD in situ."
+    }
   }
 }

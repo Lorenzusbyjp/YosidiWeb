@@ -28,7 +28,7 @@
     "countries_prefix": "Utilizzato in",
     "countries_suffix": "paesi",
     "download_btn": "Scarica dall'App Store",
-    "learn_more": "Scopri di più",
+    "learn_more": "Guarda un rilievo reale",
     "trust": {
       "bluetooth": "Collega il tuo distanziometro laser",
       "offline": "Funziona offline",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Inizia a rilevare planimetrie dal primo sopralluogo",
-      "subtitle": "Download gratuito, senza account. Le prime 3 esportazioni sono gratis.",
+      "subtitle": "Download gratuito, senza account. Le prime 3 esportazioni e il primo mese di abbonamento sono gratis.",
       "button": "Scarica dall'App Store",
-      "note": "Poi esporti in DXF e PDF con l'abbonamento mensile o con pacchetti di esportazioni."
+      "note": "Poi esporti in DXF, PDF o PNG con l'abbonamento mensile o con pacchetti di esportazioni."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-en.mp4",
     "poster": "./media/sorda/casa-sorda-en.webp",
     "film_credit": ", di Eva Libertad (2025)",
-    "film_link": "Scheda IMDb"
+    "film_link": "Scheda IMDb",
+    "summary": {
+      "title": "Cosa mostra il video",
+      "s1": "Inizia la prima linea della cucina, accanto alla scritta sul film.",
+      "s2": "La misura reale, 3,18 m, adatta la linea e la cucina si chiude con le sue pareti.",
+      "s3": "Porte e finestra della cucina; un tocco ne calcola la superficie.",
+      "s4": "Si disegna il resto della casa: l'ala del garage, le scale, i muri di cinta e i portici.",
+      "s5": "Compaiono i nomi e le superfici dei 20 spazi.",
+      "s6": "Le quote in catena, della casa e del lotto.",
+      "s7": "Esporta: la planimetria esce in DXF, pronta da condividere.",
+      "s8": "Chiusura con il marchio: YOSIDI, CAD in situ."
+    }
   }
 }

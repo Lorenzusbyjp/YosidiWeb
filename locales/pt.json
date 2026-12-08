@@ -28,7 +28,7 @@
     "countries_prefix": "Utilizado em",
     "countries_suffix": "países",
     "download_btn": "Descarregar na App Store",
-    "learn_more": "Saber mais",
+    "learn_more": "Ver um levantamento real",
     "trust": {
       "bluetooth": "Liga o teu medidor laser",
       "offline": "Funciona offline",
@@ -68,9 +68,9 @@
     },
     "final": {
       "title": "Começa a levantar plantas desde a primeira visita",
-      "subtitle": "Download gratuito, sem conta. As tuas 3 primeiras exportações são grátis.",
+      "subtitle": "Download gratuito, sem conta. As tuas 3 primeiras exportações e o primeiro mês de subscrição são grátis.",
       "button": "Descarregar na App Store",
-      "note": "Depois, exporta para DXF e PDF com a subscrição mensal ou com pacotes de exportações."
+      "note": "Depois, exporta para DXF, PDF ou PNG com a subscrição mensal ou com pacotes de exportações."
     }
   },
   "features": {
@@ -336,6 +336,17 @@
     "video": "./media/sorda/casa-sorda-en.mp4",
     "poster": "./media/sorda/casa-sorda-en.webp",
     "film_credit": ", de Eva Libertad (2025)",
-    "film_link": "Ficha no IMDb"
+    "film_link": "Ficha no IMDb",
+    "summary": {
+      "title": "O que mostra o vídeo",
+      "s1": "Começa a primeira linha da cozinha, ao lado da legenda sobre o filme.",
+      "s2": "A medida real, 3,18 m, ajusta a linha e a cozinha fecha-se com as suas paredes.",
+      "s3": "Portas e janela da cozinha; um toque calcula a sua área.",
+      "s4": "Desenha-se o resto da casa: a ala da garagem, as escadas, os muros de vedação e os alpendres.",
+      "s5": "Aparecem os nomes e as áreas dos 20 espaços.",
+      "s6": "As cotas em cadeia, da casa e do lote.",
+      "s7": "Exportar: a planta sai em DXF, pronta a partilhar.",
+      "s8": "Fecho com a marca: YOSIDI, CAD in situ."
+    }
   }
 }
