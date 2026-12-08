@@ -315,5 +315,25 @@
     "home": "Accueil",
     "privacy": "Politique de Confidentialité",
     "terms": "Conditions d'Utilisation"
+  },
+  "case": {
+    "eyebrow": "Cas réel",
+    "title": "La maison où une partie de",
+    "title_after": " a été tournée",
+    "lead": "Un vrai relevé, mesuré et dessiné in situ avec YOSIDI : la maison, l'aile du garage, les porches et le patio, avec des murs de clôture à environ 3° hors d'équerre et des murs de 7 à 60 cm.",
+    "body": "Une fois terminé, chaque pièce a sa surface et le plan part en DXF, avec ses calques et ses cotes, prêt à être repris à l'agence.",
+    "sheet": {
+      "rooms_label": "Espaces",
+      "rooms": "20, avec surface",
+      "dims_label": "Cotes",
+      "plot_label": "Parcelle",
+      "plot": "≈ 22 × 25,5 m",
+      "output_label": "Livrable",
+      "output": "DXF par calques"
+    },
+    "caption": "Vidéo accélérée, 40 s, avec son. Les mesures et les surfaces sont celles du relevé.",
+    "play": "Lire la vidéo",
+    "video": "./media/sorda/casa-sorda-en.mp4",
+    "poster": "./media/sorda/casa-sorda-en.webp"
   }
 }

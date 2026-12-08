@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initSmoothScroll();
     initCountriesCounter();
     initPlanBanner();
+    initCaseVideo();
     initHamburgerMenu();
     setCurrentYear();
 });
@@ -175,6 +176,27 @@ function initPlanBanner() {
         requestAnimationFrame(tick);
     };
     requestAnimationFrame(tick);
+}
+
+// ========================================
+// Case study video: big play button over the poster (only with JS;
+// without it the native controls are there)
+// ========================================
+function initCaseVideo() {
+    const box = document.querySelector('.case-video');
+    const video = box && box.querySelector('video');
+    const button = box && box.querySelector('.case-play');
+    if (!video || !button) return;
+
+    // One play control at a time: the big button over the poster, the native bar once it plays
+    button.hidden = false;
+    video.controls = false;
+    button.addEventListener('click', () => video.play());
+    video.addEventListener('play', () => {
+        box.classList.add('playing');
+        video.controls = true;
+    });
+    video.addEventListener('ended', () => box.classList.remove('playing'));
 }
 
 // ========================================

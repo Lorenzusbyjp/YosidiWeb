@@ -315,5 +315,25 @@
     "home": "Startseite",
     "privacy": "Datenschutzerklärung",
     "terms": "Nutzungsbedingungen"
+  },
+  "case": {
+    "eyebrow": "Echtes Projekt",
+    "title": "Das Haus, in dem Teile von",
+    "title_after": " gedreht wurden",
+    "lead": "Ein echtes Aufmaß, vor Ort gemessen und gezeichnet mit YOSIDI: das Haus, der Garagenflügel, die Veranden und der Innenhof, mit Grundstücksmauern rund 3° aus dem Winkel und Wänden von 7 bis 60 cm.",
+    "body": "Am Ende hat jeder Raum seine Fläche, und der Plan geht als DXF hinaus, mit Layern und Bemaßung, bereit für die Weiterarbeit im Büro.",
+    "sheet": {
+      "rooms_label": "Bereiche",
+      "rooms": "20, mit Fläche",
+      "dims_label": "Bemaßungen",
+      "plot_label": "Grundstück",
+      "plot": "≈ 22 × 25,5 m",
+      "output_label": "Ausgabe",
+      "output": "DXF mit Layern"
+    },
+    "caption": "Beschleunigtes Video, 40 s, mit Ton. Maße und Flächen stammen aus dem Aufmaß.",
+    "play": "Video abspielen",
+    "video": "./media/sorda/casa-sorda-en.mp4",
+    "poster": "./media/sorda/casa-sorda-en.webp"
   }
 }

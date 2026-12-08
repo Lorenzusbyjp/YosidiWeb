@@ -157,6 +157,17 @@ def translate_alt_attrs(soup: BeautifulSoup, translations: dict):
         del el["data-i18n-alt"]
 
 
+def translate_media_attrs(soup: BeautifulSoup, translations: dict):
+    """Per-language files: [data-i18n-src] and [data-i18n-poster] take the path
+    from the locale (e.g. the case-study video, Spanish or English)."""
+    for attr in ("src", "poster"):
+        for el in soup.select(f"[data-i18n-{attr}]"):
+            value = t(translations, el.get(f"data-i18n-{attr}"))
+            if value is not None:
+                el[attr] = value
+            del el[f"data-i18n-{attr}"]
+
+
 def add_breadcrumb_jsonld(soup: BeautifulSoup, lang: str, page: str, translations: dict):
     """Inject BreadcrumbList JSON-LD for non-home pages (Home → Page)."""
     if page == "index.html" or soup.head is None:
@@ -178,17 +189,11 @@ def add_breadcrumb_jsonld(soup: BeautifulSoup, lang: str, page: str, translation
 
 
 def rewrite_resource_paths(html: str) -> str:
-    """Rewrite ./css/, ./images/, ./js/ to absolute /css/, /images/, /js/."""
+    """Rewrite ./css/, ./images/, ./js/, ./fonts/, ./media/ to absolute paths."""
     # Limit to known resource folders to avoid breaking inter-page links.
-    return (
-        html
-        .replace('"./css/', '"/css/')
-        .replace('"./images/', '"/images/')
-        .replace('"./js/', '"/js/')
-        .replace("'./css/", "'/css/")
-        .replace("'./images/", "'/images/")
-        .replace("'./js/", "'/js/")
-    )
+    for folder in ("css", "images", "js", "fonts", "media"):
+        html = html.replace(f'"./{folder}/', f'"/{folder}/').replace(f"'./{folder}/", f"'/{folder}/")
+    return html
 
 
 def update_canonical(soup: BeautifulSoup, lang: str, page: str):
@@ -338,6 +343,7 @@ def render(template_html: str, translations: dict, lang: str, page: str) -> str:
     translate_data_i18n(soup, translations)
     translate_aria_labels(soup, translations)
     translate_alt_attrs(soup, translations)
+    translate_media_attrs(soup, translations)
     update_canonical(soup, lang, page)
     update_og_meta(soup, lang, page, translations)
     remove_existing_alternates(soup)

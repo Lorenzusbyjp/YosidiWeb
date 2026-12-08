@@ -315,5 +315,25 @@
     "home": "Início",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Utilização"
+  },
+  "case": {
+    "eyebrow": "Caso real",
+    "title": "A casa onde foi filmada parte de",
+    "title_after": "",
+    "lead": "Um levantamento a sério, medido e desenhado no local com o YOSIDI: a casa, a ala da garagem, os alpendres e o pátio, com muros de vedação cerca de 3° fora de esquadro e paredes de 7 a 60 cm.",
+    "body": "No fim, cada divisão tem a sua área e a planta sai em DXF, com as suas camadas e cotas, pronta para continuar no atelier.",
+    "sheet": {
+      "rooms_label": "Espaços",
+      "rooms": "20, com área",
+      "dims_label": "Cotas",
+      "plot_label": "Lote",
+      "plot": "≈ 22 × 25,5 m",
+      "output_label": "Entrega",
+      "output": "DXF por camadas"
+    },
+    "caption": "Vídeo acelerado, 40 s, com som. As medidas e as áreas são as do levantamento.",
+    "play": "Reproduzir o vídeo",
+    "video": "./media/sorda/casa-sorda-en.mp4",
+    "poster": "./media/sorda/casa-sorda-en.webp"
   }
 }

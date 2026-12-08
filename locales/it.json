@@ -315,5 +315,25 @@
     "home": "Home",
     "privacy": "Informativa sulla Privacy",
     "terms": "Termini di Utilizzo"
+  },
+  "case": {
+    "eyebrow": "Caso reale",
+    "title": "La casa dove è stata girata parte di",
+    "title_after": "",
+    "lead": "Un rilievo vero, misurato e disegnato in loco con YOSIDI: la casa, l'ala del garage, i portici e il cortile, con muri di cinta fuori squadra di circa 3° e pareti da 7 a 60 cm.",
+    "body": "Alla fine ogni ambiente ha la sua superficie e la planimetria esce in DXF, con i suoi layer e le sue quote, pronta per continuare in studio.",
+    "sheet": {
+      "rooms_label": "Spazi",
+      "rooms": "20, con superficie",
+      "dims_label": "Quote",
+      "plot_label": "Lotto",
+      "plot": "≈ 22 × 25,5 m",
+      "output_label": "Consegna",
+      "output": "DXF a layer"
+    },
+    "caption": "Video accelerato, 40 s, con audio. Misure e superfici sono quelle del rilievo.",
+    "play": "Riproduci il video",
+    "video": "./media/sorda/casa-sorda-en.mp4",
+    "poster": "./media/sorda/casa-sorda-en.webp"
   }
 }

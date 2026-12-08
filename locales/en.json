@@ -315,5 +315,25 @@
     "home": "Home",
     "privacy": "Privacy Policy",
     "terms": "Terms of Use"
+  },
+  "case": {
+    "eyebrow": "Real project",
+    "title": "The house where part of",
+    "title_after": " was filmed",
+    "lead": "A real survey, measured and drawn on site with YOSIDI: the house, the garage wing, the porches, and the patio, with boundary walls about 3° out of square and walls from 7 to 60 cm thick.",
+    "body": "When it's done, every room has its area and the plan goes out as a DXF, with its layers and dimensions, ready to carry on at the office.",
+    "sheet": {
+      "rooms_label": "Spaces",
+      "rooms": "20, with areas",
+      "dims_label": "Dimensions",
+      "plot_label": "Plot",
+      "plot": "≈ 22 × 25.5 m",
+      "output_label": "Output",
+      "output": "Layered DXF"
+    },
+    "caption": "Sped-up video, 40 s, with sound. Measurements and areas are the ones from the survey.",
+    "play": "Play the video",
+    "video": "./media/sorda/casa-sorda-en.mp4",
+    "poster": "./media/sorda/casa-sorda-en.webp"
   }
 }

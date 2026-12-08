@@ -315,5 +315,25 @@
     "home": "Inicio",
     "privacy": "Política de Privacidad",
     "terms": "Términos de Uso"
+  },
+  "case": {
+    "eyebrow": "Caso real",
+    "title": "La casa donde se rodó parte de",
+    "title_after": "",
+    "lead": "Un levantamiento de verdad, medido y dibujado in situ con YOSIDI: la vivienda, el ala de la cochera, los porches y el patio, con tapias unos 3° fuera de escuadra y muros de 7 a 60 cm.",
+    "body": "Al terminar, cada estancia tiene su superficie y el plano sale en DXF, con sus capas y sus cotas, listo para seguir en el estudio.",
+    "sheet": {
+      "rooms_label": "Recintos",
+      "rooms": "20, con superficie",
+      "dims_label": "Cotas",
+      "plot_label": "Parcela",
+      "plot": "≈ 22 × 25,5 m",
+      "output_label": "Entrega",
+      "output": "DXF por capas"
+    },
+    "caption": "Vídeo acelerado, 40 s, con sonido. Las medidas y superficies son las del levantamiento.",
+    "play": "Reproducir el vídeo",
+    "video": "./media/sorda/casa-sorda-es.mp4",
+    "poster": "./media/sorda/casa-sorda-es.webp"
   }
 }

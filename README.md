@@ -27,6 +27,8 @@ YosidiWeb/
 │   │   └── 404.html
 │   └── scripts/                 ← Herramientas de desarrollo
 │       ├── plan_svg.py          ← Dibuja el plano del hero en SVG (lo llama build.py)
+│       ├── webvideo.swift       ← Recodifica un vídeo para la web (H.264, bitrate fijo)
+│       ├── frame.swift          ← Saca un fotograma de un vídeo (portadas)
 │       ├── optimize-images.sh
 │       └── update-image-dimensions.sh
 │
@@ -37,6 +39,7 @@ YosidiWeb/
 │
 ├── css/styles.css               ← Estilos compartidos (todos los idiomas)
 ├── fonts/                       ← Montserrat de la marca, en woff2 recortado (licencia OFL)
+├── media/sorda/                 ← Vídeo del caso real (es y en) y su portada, ver «Caso real»
 ├── js/
 │   ├── i18n.js                  ← Toggle del switcher + persiste idioma elegido
 │   └── main.js                  ← Animaciones, carrusel, hamburguesa, etc.
@@ -278,6 +281,30 @@ Cosas que se decidieron por una razón concreta y no conviene revertir sin conte
   (`pip install fonttools brotli`).
 - **El selector de idioma es `position: fixed`**: en móvil va a la izquierda de la hamburguesa y
   entre 769 y 1360 px el menú le deja sitio. Antes la tapaba y pisaba el último enlace.
+
+## Caso real: la casa donde se rodó parte de *Sorda*
+
+- Sección `#case`, justo debajo del hero. **De la película solo el nombre y el hecho de que allí
+  se rodó parte de ella**: sin fotogramas, cartel, música ni identidad visual (norma del guion,
+  `media/guion/GUION-casa-sorda.md` del repo de la app). El texto de la web no nombra el lugar;
+  el vídeo sí lo muestra al principio.
+- Los datos de la ficha (20 recintos con superficie, 56 cotas, parcela de unos 22 × 25,5 m, muros
+  de 7 a 60 cm, tapias unos 3° fuera de escuadra) salen del inventario y del DXF exportado
+  (`media/salida/sorda/` y `media/herramientas/casa-sorda/LEEME.md` del repo de la app).
+- **Vídeo por idioma**: `/es/` lleva el español y el resto el inglés. La ruta está en el locale
+  (`case.video`, `case.poster`) y `build.py` la pone con `data-i18n-src` / `data-i18n-poster`.
+- `preload="none"`: hasta que se pulsa solo baja la portada (~30 KB). Con JS se ve un botón grande
+  sobre la portada y la barra nativa aparece al reproducir; sin JS, la barra nativa.
+- Rehacer los vídeos desde los originales 4K de la app (`media/salida/sorda/casa-mazarron-<es|en>-16x9.mp4`):
+  ```bash
+  swiftc -O _src/scripts/webvideo.swift -o /tmp/webvideo
+  /tmp/webvideo <original> media/sorda/casa-sorda-es.mp4 1280 1200000   # 720p, ~5,4 MB
+  swiftc -O _src/scripts/frame.swift -o /tmp/frame
+  /tmp/frame <original> 29 /tmp/portada.png 1280 && cwebp -q 82 /tmp/portada.png -o media/sorda/casa-sorda-es.webp
+  ```
+  Cada vídeo queda para siempre en el historial de git: no recodificar sin motivo.
+- Para probar el vídeo en local con Safari hace falta un servidor con `Range` (el
+  `python3 -m http.server` no lo tiene y Safari no reproduce). GitHub Pages sí lo tiene.
 
 ## Pendientes / mejoras futuras opcionales
 
