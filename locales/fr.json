@@ -334,6 +334,8 @@
     "caption": "Vidéo accélérée, 40 s, avec son. Les mesures et les surfaces sont celles du relevé.",
     "play": "Lire la vidéo",
     "video": "./media/sorda/casa-sorda-en.mp4",
-    "poster": "./media/sorda/casa-sorda-en.webp"
+    "poster": "./media/sorda/casa-sorda-en.webp",
+    "film_credit": ", d'Eva Libertad (2025)",
+    "film_link": "Fiche IMDb"
   }
 }

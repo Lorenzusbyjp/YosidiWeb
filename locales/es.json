@@ -334,6 +334,8 @@
     "caption": "Vídeo acelerado, 40 s, con sonido. Las medidas y superficies son las del levantamiento.",
     "play": "Reproducir el vídeo",
     "video": "./media/sorda/casa-sorda-es.mp4",
-    "poster": "./media/sorda/casa-sorda-es.webp"
+    "poster": "./media/sorda/casa-sorda-es.webp",
+    "film_credit": ", de Eva Libertad (2025)",
+    "film_link": "Ficha en IMDb"
   }
 }

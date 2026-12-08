@@ -644,6 +644,22 @@ a:focus-visible,
     font-weight: 500;
 }
 
+.case-film {
+    margin: -0.5rem 0 1.5rem;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}
+
+.case-film a {
+    color: var(--brand-blue-1);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.case-film a::after {
+    content: ' ↗';
+}
+
 .case-lead {
     margin-bottom: 1rem;
     font-size: 1.125rem;

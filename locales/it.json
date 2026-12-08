@@ -334,6 +334,8 @@
     "caption": "Video accelerato, 40 s, con audio. Misure e superfici sono quelle del rilievo.",
     "play": "Riproduci il video",
     "video": "./media/sorda/casa-sorda-en.mp4",
-    "poster": "./media/sorda/casa-sorda-en.webp"
+    "poster": "./media/sorda/casa-sorda-en.webp",
+    "film_credit": ", di Eva Libertad (2025)",
+    "film_link": "Scheda IMDb"
   }
 }

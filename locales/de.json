@@ -334,6 +334,8 @@
     "caption": "Beschleunigtes Video, 40 s, mit Ton. Maße und Flächen stammen aus dem Aufmaß.",
     "play": "Video abspielen",
     "video": "./media/sorda/casa-sorda-en.mp4",
-    "poster": "./media/sorda/casa-sorda-en.webp"
+    "poster": "./media/sorda/casa-sorda-en.webp",
+    "film_credit": " von Eva Libertad (2025)",
+    "film_link": "IMDb-Eintrag"
   }
 }

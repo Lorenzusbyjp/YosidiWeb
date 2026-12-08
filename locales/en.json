@@ -334,6 +334,8 @@
     "caption": "Sped-up video, 40 s, with sound. Measurements and areas are the ones from the survey.",
     "play": "Play the video",
     "video": "./media/sorda/casa-sorda-en.mp4",
-    "poster": "./media/sorda/casa-sorda-en.webp"
+    "poster": "./media/sorda/casa-sorda-en.webp",
+    "film_credit": " (Deaf), directed by Eva Libertad, 2025",
+    "film_link": "IMDb page"
   }
 }
